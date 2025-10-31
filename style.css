@@ -1,0 +1,19 @@
+#bird {
+    width: 400px;
+    display: block;
+    margin: auto;
+
+}
+
+.text {
+    text-align: center;
+    font-family: Arial;
+}   
+
+#main {
+    color: blue
+}
+
+body {
+    color: goldenrod
+}
